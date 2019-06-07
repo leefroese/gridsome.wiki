@@ -43,7 +43,6 @@ module.exports = function (api) {
       route: '/menu/:slug'
     })
 
-
     for (const item of data) {
       contentType.addNode({
         id: item.ID,
