@@ -7,8 +7,8 @@
 * Single templates in gridsome are made in the `/templates` folder.
 * The naming conventions is `WordPressPostType.vue`. Ex: `WordPressPost.vue`, `WordPressEvent.vue`, `WordPressPage.vue`
 
-WordPressPage.vue example
 ```vue
+<!-- WordPressPage.vue example -->
 <template>
   <Layout>
     <h1 v-html="$page.wordPressPage.title"/>
