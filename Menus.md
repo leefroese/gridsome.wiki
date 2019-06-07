@@ -33,7 +33,6 @@ const axios = require('axios')
 
 module.exports = function (api) {
 
-
   api.loadSource(async store => {
 
     const { data } = await axios.get('https://url.com/wp-json/wp-api-menus/v2/menu-locations/main_menu')
