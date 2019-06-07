@@ -1,5 +1,8 @@
 # Post Types
 
+* [Single Templates](#single-templates)
+* [Routing](#routing)
+
 ## Single Templates
 * Single templates in gridsome are made in the `/templates` folder.
 * The naming conventions is `WordPressPostType.vue`. Ex: `WordPressPost.vue`, `WordPressEvent.vue`, `WordPressPage.vue`
