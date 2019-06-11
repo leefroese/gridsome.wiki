@@ -1,5 +1,3 @@
-# Post Types
-
 * [Single Templates](#single-templates)
 * [Routing](#routing)
 
