@@ -1,5 +1,3 @@
-# Menus
-
 * [Menu Locations](#menu-locations)
 * [Adding Menus to WP REST API](#adding-menus-to-wp-rest-api)
 * [Adding Menus to Gridsome](#adding-menus-to-gridsome)
