@@ -4,9 +4,9 @@
 ## Install Gridsome CLI and Dependencies
 
 1. Ensure you're running Node version 10.12.0. If not, install [Node Version Manager](https://github.com/nvm-sh/nvm)
-1. Install the Gridsome CLI globally by running `npm install --global @gridsome/cli`.
-2. Clone the project repo locally.
-3. Install dependencies by changing to the local repo's directory and running `npm install`.
+2. Install the Gridsome CLI globally by running `npm install --global @gridsome/cli`.
+3. Clone the project repo locally.
+4. Install dependencies by changing to the local repo's directory and running `npm install`.
 
 ## Run Gridsome
 
