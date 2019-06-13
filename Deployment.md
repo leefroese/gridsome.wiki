@@ -1,6 +1,6 @@
 * [Deploying Live](#deploying-live)
-* [Deploying Changes from WordPress](#deploying-changes-from-wordpress)
 * [Previewing from WordPress](#previewing-from-wordpress)
+* [Deploying Changes from WordPress](#deploying-changes-from-wordpress)
 
 ## Deploying Live
 
